@@ -1,11 +1,11 @@
 const express = require('express');
 const pool = require('../db/pool');
 const filtersController = require('../controllers/filters.controller');
-const analyticsController = require('../controllers/analytics.controller');
+const analytics = require('../controllers/analytics.controller');
+const { validateQuery, requireCommodity } = require('../middleware/validate');
 
 const router = express.Router();
 
-// Healthcheck
 router.get('/health', async (req, res) => {
   try {
     await pool.query('SELECT 1');
@@ -16,12 +16,11 @@ router.get('/health', async (req, res) => {
   }
 });
 
-// Endpoints Day 1
 router.get('/filters', filtersController.getFilters);
-
-// Endpoints Day 2
-router.get('/kpis', analyticsController.getKpis);
-router.get('/trends', analyticsController.getTrends);
-router.get('/country-comparison', analyticsController.getCountryComparison);
+router.get('/kpis', validateQuery, analytics.getKpis);
+router.get('/trends', validateQuery, analytics.getTrends);
+router.get('/country-comparison', validateQuery, requireCommodity, analytics.getCountryComparison);
+router.get('/commodity-ranking', validateQuery, analytics.getCommodityRanking);
+router.get('/global-indices', validateQuery, analytics.getGlobalIndices);
 
 module.exports = router;
