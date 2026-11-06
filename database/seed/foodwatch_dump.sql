@@ -2,12 +2,12 @@
 -- PostgreSQL database dump
 --
 
-\restrict XXljbf2amJIf7kcYElcZenZOax5TZqfLBeceuMyFMMRF1iuzXvSE8IlQixKPa4x
+\restrict K9y1TfEiijFNFpj8CHp8ygDWrgYp0fWKoddade1wxGzB9RyDF4mYLaLqLD0AzGe
 
 -- Dumped from database version 18.6
 -- Dumped by pg_dump version 18.6
 
--- Started on 2026-11-06 22:22:00
+-- Started on 2026-11-06 23:05:43
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -10623,11 +10623,11 @@ ALTER TABLE ONLY public.price_observations
     ADD CONSTRAINT price_observations_market_id_fkey FOREIGN KEY (market_id) REFERENCES public.markets(market_id);
 
 
--- Completed on 2026-11-06 22:22:00
+-- Completed on 2026-11-06 23:05:43
 
 --
 -- PostgreSQL database dump complete
 --
 
-\unrestrict XXljbf2amJIf7kcYElcZenZOax5TZqfLBeceuMyFMMRF1iuzXvSE8IlQixKPa4x
+\unrestrict K9y1TfEiijFNFpj8CHp8ygDWrgYp0fWKoddade1wxGzB9RyDF4mYLaLqLD0AzGe
 
