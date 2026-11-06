@@ -1,0 +1,251 @@
+index_observation_id,observation_date,food_group,index_value,unit,data_origin
+1,2022-01-01,Cereals,102.32,index_points,SYNTHETIC
+2,2022-02-01,Cereals,105.33,index_points,SYNTHETIC
+3,2022-03-01,Cereals,113.62,index_points,SYNTHETIC
+4,2022-04-01,Cereals,113.93,index_points,SYNTHETIC
+5,2022-05-01,Cereals,120.39,index_points,SYNTHETIC
+6,2022-06-01,Cereals,119.31,index_points,SYNTHETIC
+7,2022-07-01,Cereals,119.76,index_points,SYNTHETIC
+8,2022-08-01,Cereals,123.07,index_points,SYNTHETIC
+9,2022-09-01,Cereals,123.28,index_points,SYNTHETIC
+10,2022-10-01,Cereals,129.01,index_points,SYNTHETIC
+11,2022-11-01,Cereals,132.05,index_points,SYNTHETIC
+12,2022-12-01,Cereals,136.54,index_points,SYNTHETIC
+13,2023-01-01,Cereals,143.83,index_points,SYNTHETIC
+14,2023-02-01,Cereals,142.2,index_points,SYNTHETIC
+15,2023-03-01,Cereals,136.88,index_points,SYNTHETIC
+16,2023-04-01,Cereals,136.1,index_points,SYNTHETIC
+17,2023-05-01,Cereals,131.55,index_points,SYNTHETIC
+18,2023-06-01,Cereals,130.52,index_points,SYNTHETIC
+19,2023-07-01,Cereals,134.34,index_points,SYNTHETIC
+20,2023-08-01,Cereals,130.94,index_points,SYNTHETIC
+21,2023-09-01,Cereals,125.44,index_points,SYNTHETIC
+22,2023-10-01,Cereals,127.44,index_points,SYNTHETIC
+23,2023-11-01,Cereals,128.74,index_points,SYNTHETIC
+24,2023-12-01,Cereals,127.91,index_points,SYNTHETIC
+25,2024-01-01,Cereals,126.96,index_points,SYNTHETIC
+26,2024-02-01,Cereals,130.83,index_points,SYNTHETIC
+27,2024-03-01,Cereals,130.02,index_points,SYNTHETIC
+28,2024-04-01,Cereals,134.24,index_points,SYNTHETIC
+29,2024-05-01,Cereals,134.0,index_points,SYNTHETIC
+30,2024-06-01,Cereals,137.35,index_points,SYNTHETIC
+31,2024-07-01,Cereals,133.53,index_points,SYNTHETIC
+32,2024-08-01,Cereals,131.96,index_points,SYNTHETIC
+33,2024-09-01,Cereals,136.63,index_points,SYNTHETIC
+34,2024-10-01,Cereals,140.79,index_points,SYNTHETIC
+35,2024-11-01,Cereals,146.56,index_points,SYNTHETIC
+36,2024-12-01,Cereals,151.73,index_points,SYNTHETIC
+37,2025-01-01,Cereals,148.01,index_points,SYNTHETIC
+38,2025-02-01,Cereals,142.95,index_points,SYNTHETIC
+39,2025-03-01,Cereals,149.23,index_points,SYNTHETIC
+40,2025-04-01,Cereals,153.3,index_points,SYNTHETIC
+41,2025-05-01,Cereals,156.04,index_points,SYNTHETIC
+42,2025-06-01,Cereals,158.83,index_points,SYNTHETIC
+43,2025-07-01,Cereals,162.38,index_points,SYNTHETIC
+44,2025-08-01,Cereals,154.61,index_points,SYNTHETIC
+45,2025-09-01,Cereals,162.55,index_points,SYNTHETIC
+46,2025-10-01,Cereals,165.92,index_points,SYNTHETIC
+47,2025-11-01,Cereals,159.82,index_points,SYNTHETIC
+48,2025-12-01,Cereals,159.43,index_points,SYNTHETIC
+49,2026-01-01,Cereals,159.69,index_points,SYNTHETIC
+50,2026-02-01,Cereals,159.73,index_points,SYNTHETIC
+51,2022-01-01,Vegetable oils,99.75,index_points,SYNTHETIC
+52,2022-02-01,Vegetable oils,98.81,index_points,SYNTHETIC
+53,2022-03-01,Vegetable oils,101.0,index_points,SYNTHETIC
+54,2022-04-01,Vegetable oils,103.52,index_points,SYNTHETIC
+55,2022-05-01,Vegetable oils,106.77,index_points,SYNTHETIC
+56,2022-06-01,Vegetable oils,105.81,index_points,SYNTHETIC
+57,2022-07-01,Vegetable oils,103.98,index_points,SYNTHETIC
+58,2022-08-01,Vegetable oils,101.79,index_points,SYNTHETIC
+59,2022-09-01,Vegetable oils,100.42,index_points,SYNTHETIC
+60,2022-10-01,Vegetable oils,101.57,index_points,SYNTHETIC
+61,2022-11-01,Vegetable oils,97.89,index_points,SYNTHETIC
+62,2022-12-01,Vegetable oils,100.4,index_points,SYNTHETIC
+63,2023-01-01,Vegetable oils,101.42,index_points,SYNTHETIC
+64,2023-02-01,Vegetable oils,97.69,index_points,SYNTHETIC
+65,2023-03-01,Vegetable oils,96.44,index_points,SYNTHETIC
+66,2023-04-01,Vegetable oils,97.36,index_points,SYNTHETIC
+67,2023-05-01,Vegetable oils,93.08,index_points,SYNTHETIC
+68,2023-06-01,Vegetable oils,97.94,index_points,SYNTHETIC
+69,2023-07-01,Vegetable oils,97.83,index_points,SYNTHETIC
+70,2023-08-01,Vegetable oils,97.06,index_points,SYNTHETIC
+71,2023-09-01,Vegetable oils,97.5,index_points,SYNTHETIC
+72,2023-10-01,Vegetable oils,96.41,index_points,SYNTHETIC
+73,2023-11-01,Vegetable oils,101.94,index_points,SYNTHETIC
+74,2023-12-01,Vegetable oils,105.14,index_points,SYNTHETIC
+75,2024-01-01,Vegetable oils,106.12,index_points,SYNTHETIC
+76,2024-02-01,Vegetable oils,108.0,index_points,SYNTHETIC
+77,2024-03-01,Vegetable oils,105.5,index_points,SYNTHETIC
+78,2024-04-01,Vegetable oils,106.55,index_points,SYNTHETIC
+79,2024-05-01,Vegetable oils,104.99,index_points,SYNTHETIC
+80,2024-06-01,Vegetable oils,104.81,index_points,SYNTHETIC
+81,2024-07-01,Vegetable oils,102.41,index_points,SYNTHETIC
+82,2024-08-01,Vegetable oils,104.4,index_points,SYNTHETIC
+83,2024-09-01,Vegetable oils,105.48,index_points,SYNTHETIC
+84,2024-10-01,Vegetable oils,102.0,index_points,SYNTHETIC
+85,2024-11-01,Vegetable oils,101.63,index_points,SYNTHETIC
+86,2024-12-01,Vegetable oils,101.18,index_points,SYNTHETIC
+87,2025-01-01,Vegetable oils,99.68,index_points,SYNTHETIC
+88,2025-02-01,Vegetable oils,100.49,index_points,SYNTHETIC
+89,2025-03-01,Vegetable oils,98.98,index_points,SYNTHETIC
+90,2025-04-01,Vegetable oils,97.78,index_points,SYNTHETIC
+91,2025-05-01,Vegetable oils,96.41,index_points,SYNTHETIC
+92,2025-06-01,Vegetable oils,93.06,index_points,SYNTHETIC
+93,2025-07-01,Vegetable oils,93.25,index_points,SYNTHETIC
+94,2025-08-01,Vegetable oils,89.32,index_points,SYNTHETIC
+95,2025-09-01,Vegetable oils,84.4,index_points,SYNTHETIC
+96,2025-10-01,Vegetable oils,88.28,index_points,SYNTHETIC
+97,2025-11-01,Vegetable oils,85.02,index_points,SYNTHETIC
+98,2025-12-01,Vegetable oils,83.92,index_points,SYNTHETIC
+99,2026-01-01,Vegetable oils,77.56,index_points,SYNTHETIC
+100,2026-02-01,Vegetable oils,78.26,index_points,SYNTHETIC
+101,2022-01-01,Dairy,104.86,index_points,SYNTHETIC
+102,2022-02-01,Dairy,105.61,index_points,SYNTHETIC
+103,2022-03-01,Dairy,107.99,index_points,SYNTHETIC
+104,2022-04-01,Dairy,112.27,index_points,SYNTHETIC
+105,2022-05-01,Dairy,120.61,index_points,SYNTHETIC
+106,2022-06-01,Dairy,115.73,index_points,SYNTHETIC
+107,2022-07-01,Dairy,119.48,index_points,SYNTHETIC
+108,2022-08-01,Dairy,119.48,index_points,SYNTHETIC
+109,2022-09-01,Dairy,119.71,index_points,SYNTHETIC
+110,2022-10-01,Dairy,119.48,index_points,SYNTHETIC
+111,2022-11-01,Dairy,116.62,index_points,SYNTHETIC
+112,2022-12-01,Dairy,122.39,index_points,SYNTHETIC
+113,2023-01-01,Dairy,124.94,index_points,SYNTHETIC
+114,2023-02-01,Dairy,124.87,index_points,SYNTHETIC
+115,2023-03-01,Dairy,128.89,index_points,SYNTHETIC
+116,2023-04-01,Dairy,131.33,index_points,SYNTHETIC
+117,2023-05-01,Dairy,129.02,index_points,SYNTHETIC
+118,2023-06-01,Dairy,127.35,index_points,SYNTHETIC
+119,2023-07-01,Dairy,128.23,index_points,SYNTHETIC
+120,2023-08-01,Dairy,129.08,index_points,SYNTHETIC
+121,2023-09-01,Dairy,126.19,index_points,SYNTHETIC
+122,2023-10-01,Dairy,129.42,index_points,SYNTHETIC
+123,2023-11-01,Dairy,133.08,index_points,SYNTHETIC
+124,2023-12-01,Dairy,135.41,index_points,SYNTHETIC
+125,2024-01-01,Dairy,138.84,index_points,SYNTHETIC
+126,2024-02-01,Dairy,139.6,index_points,SYNTHETIC
+127,2024-03-01,Dairy,137.82,index_points,SYNTHETIC
+128,2024-04-01,Dairy,141.8,index_points,SYNTHETIC
+129,2024-05-01,Dairy,141.02,index_points,SYNTHETIC
+130,2024-06-01,Dairy,139.12,index_points,SYNTHETIC
+131,2024-07-01,Dairy,141.67,index_points,SYNTHETIC
+132,2024-08-01,Dairy,138.57,index_points,SYNTHETIC
+133,2024-09-01,Dairy,141.8,index_points,SYNTHETIC
+134,2024-10-01,Dairy,141.85,index_points,SYNTHETIC
+135,2024-11-01,Dairy,139.09,index_points,SYNTHETIC
+136,2024-12-01,Dairy,139.53,index_points,SYNTHETIC
+137,2025-01-01,Dairy,145.52,index_points,SYNTHETIC
+138,2025-02-01,Dairy,145.92,index_points,SYNTHETIC
+139,2025-03-01,Dairy,143.93,index_points,SYNTHETIC
+140,2025-04-01,Dairy,137.27,index_points,SYNTHETIC
+141,2025-05-01,Dairy,135.89,index_points,SYNTHETIC
+142,2025-06-01,Dairy,132.55,index_points,SYNTHETIC
+143,2025-07-01,Dairy,131.1,index_points,SYNTHETIC
+144,2025-08-01,Dairy,124.83,index_points,SYNTHETIC
+145,2025-09-01,Dairy,127.64,index_points,SYNTHETIC
+146,2025-10-01,Dairy,126.4,index_points,SYNTHETIC
+147,2025-11-01,Dairy,128.07,index_points,SYNTHETIC
+148,2025-12-01,Dairy,131.88,index_points,SYNTHETIC
+149,2026-01-01,Dairy,133.65,index_points,SYNTHETIC
+150,2026-02-01,Dairy,140.36,index_points,SYNTHETIC
+151,2022-01-01,Meat,100.35,index_points,SYNTHETIC
+152,2022-02-01,Meat,100.05,index_points,SYNTHETIC
+153,2022-03-01,Meat,102.21,index_points,SYNTHETIC
+154,2022-04-01,Meat,103.92,index_points,SYNTHETIC
+155,2022-05-01,Meat,104.87,index_points,SYNTHETIC
+156,2022-06-01,Meat,101.54,index_points,SYNTHETIC
+157,2022-07-01,Meat,107.6,index_points,SYNTHETIC
+158,2022-08-01,Meat,103.09,index_points,SYNTHETIC
+159,2022-09-01,Meat,106.77,index_points,SYNTHETIC
+160,2022-10-01,Meat,106.48,index_points,SYNTHETIC
+161,2022-11-01,Meat,104.02,index_points,SYNTHETIC
+162,2022-12-01,Meat,106.09,index_points,SYNTHETIC
+163,2023-01-01,Meat,108.5,index_points,SYNTHETIC
+164,2023-02-01,Meat,101.7,index_points,SYNTHETIC
+165,2023-03-01,Meat,104.22,index_points,SYNTHETIC
+166,2023-04-01,Meat,105.99,index_points,SYNTHETIC
+167,2023-05-01,Meat,111.15,index_points,SYNTHETIC
+168,2023-06-01,Meat,107.05,index_points,SYNTHETIC
+169,2023-07-01,Meat,109.77,index_points,SYNTHETIC
+170,2023-08-01,Meat,113.45,index_points,SYNTHETIC
+171,2023-09-01,Meat,114.09,index_points,SYNTHETIC
+172,2023-10-01,Meat,115.62,index_points,SYNTHETIC
+173,2023-11-01,Meat,115.49,index_points,SYNTHETIC
+174,2023-12-01,Meat,120.64,index_points,SYNTHETIC
+175,2024-01-01,Meat,122.26,index_points,SYNTHETIC
+176,2024-02-01,Meat,119.18,index_points,SYNTHETIC
+177,2024-03-01,Meat,115.41,index_points,SYNTHETIC
+178,2024-04-01,Meat,119.93,index_points,SYNTHETIC
+179,2024-05-01,Meat,120.93,index_points,SYNTHETIC
+180,2024-06-01,Meat,118.99,index_points,SYNTHETIC
+181,2024-07-01,Meat,123.74,index_points,SYNTHETIC
+182,2024-08-01,Meat,120.3,index_points,SYNTHETIC
+183,2024-09-01,Meat,120.85,index_points,SYNTHETIC
+184,2024-10-01,Meat,123.49,index_points,SYNTHETIC
+185,2024-11-01,Meat,122.05,index_points,SYNTHETIC
+186,2024-12-01,Meat,118.9,index_points,SYNTHETIC
+187,2025-01-01,Meat,124.67,index_points,SYNTHETIC
+188,2025-02-01,Meat,120.03,index_points,SYNTHETIC
+189,2025-03-01,Meat,117.9,index_points,SYNTHETIC
+190,2025-04-01,Meat,117.19,index_points,SYNTHETIC
+191,2025-05-01,Meat,118.25,index_points,SYNTHETIC
+192,2025-06-01,Meat,123.25,index_points,SYNTHETIC
+193,2025-07-01,Meat,122.75,index_points,SYNTHETIC
+194,2025-08-01,Meat,127.66,index_points,SYNTHETIC
+195,2025-09-01,Meat,131.53,index_points,SYNTHETIC
+196,2025-10-01,Meat,126.95,index_points,SYNTHETIC
+197,2025-11-01,Meat,130.43,index_points,SYNTHETIC
+198,2025-12-01,Meat,131.86,index_points,SYNTHETIC
+199,2026-01-01,Meat,128.75,index_points,SYNTHETIC
+200,2026-02-01,Meat,124.54,index_points,SYNTHETIC
+201,2022-01-01,Sugar,100.12,index_points,SYNTHETIC
+202,2022-02-01,Sugar,97.93,index_points,SYNTHETIC
+203,2022-03-01,Sugar,100.99,index_points,SYNTHETIC
+204,2022-04-01,Sugar,107.36,index_points,SYNTHETIC
+205,2022-05-01,Sugar,110.52,index_points,SYNTHETIC
+206,2022-06-01,Sugar,106.09,index_points,SYNTHETIC
+207,2022-07-01,Sugar,110.04,index_points,SYNTHETIC
+208,2022-08-01,Sugar,111.06,index_points,SYNTHETIC
+209,2022-09-01,Sugar,106.99,index_points,SYNTHETIC
+210,2022-10-01,Sugar,107.31,index_points,SYNTHETIC
+211,2022-11-01,Sugar,105.44,index_points,SYNTHETIC
+212,2022-12-01,Sugar,111.41,index_points,SYNTHETIC
+213,2023-01-01,Sugar,111.75,index_points,SYNTHETIC
+214,2023-02-01,Sugar,108.78,index_points,SYNTHETIC
+215,2023-03-01,Sugar,110.43,index_points,SYNTHETIC
+216,2023-04-01,Sugar,110.91,index_points,SYNTHETIC
+217,2023-05-01,Sugar,112.1,index_points,SYNTHETIC
+218,2023-06-01,Sugar,112.37,index_points,SYNTHETIC
+219,2023-07-01,Sugar,112.76,index_points,SYNTHETIC
+220,2023-08-01,Sugar,111.86,index_points,SYNTHETIC
+221,2023-09-01,Sugar,109.68,index_points,SYNTHETIC
+222,2023-10-01,Sugar,106.18,index_points,SYNTHETIC
+223,2023-11-01,Sugar,104.68,index_points,SYNTHETIC
+224,2023-12-01,Sugar,106.36,index_points,SYNTHETIC
+225,2024-01-01,Sugar,102.74,index_points,SYNTHETIC
+226,2024-02-01,Sugar,103.28,index_points,SYNTHETIC
+227,2024-03-01,Sugar,105.8,index_points,SYNTHETIC
+228,2024-04-01,Sugar,108.48,index_points,SYNTHETIC
+229,2024-05-01,Sugar,111.45,index_points,SYNTHETIC
+230,2024-06-01,Sugar,111.57,index_points,SYNTHETIC
+231,2024-07-01,Sugar,113.8,index_points,SYNTHETIC
+232,2024-08-01,Sugar,117.29,index_points,SYNTHETIC
+233,2024-09-01,Sugar,118.36,index_points,SYNTHETIC
+234,2024-10-01,Sugar,117.36,index_points,SYNTHETIC
+235,2024-11-01,Sugar,114.83,index_points,SYNTHETIC
+236,2024-12-01,Sugar,117.76,index_points,SYNTHETIC
+237,2025-01-01,Sugar,117.14,index_points,SYNTHETIC
+238,2025-02-01,Sugar,118.5,index_points,SYNTHETIC
+239,2025-03-01,Sugar,120.3,index_points,SYNTHETIC
+240,2025-04-01,Sugar,123.3,index_points,SYNTHETIC
+241,2025-05-01,Sugar,123.83,index_points,SYNTHETIC
+242,2025-06-01,Sugar,123.03,index_points,SYNTHETIC
+243,2025-07-01,Sugar,121.97,index_points,SYNTHETIC
+244,2025-08-01,Sugar,125.85,index_points,SYNTHETIC
+245,2025-09-01,Sugar,130.6,index_points,SYNTHETIC
+246,2025-10-01,Sugar,126.73,index_points,SYNTHETIC
+247,2025-11-01,Sugar,129.77,index_points,SYNTHETIC
+248,2025-12-01,Sugar,124.6,index_points,SYNTHETIC
+249,2026-01-01,Sugar,118.9,index_points,SYNTHETIC
+250,2026-02-01,Sugar,118.99,index_points,SYNTHETIC

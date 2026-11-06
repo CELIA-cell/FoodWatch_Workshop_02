@@ -1,0 +1,11 @@
+market_id,market_name,country_id,market_type
+1,Algiers Central Market,1,Retail
+2,Oran Wholesale Market,1,Wholesale
+3,Casablanca Central Market,2,Retail
+4,Rabat Retail Market,2,Retail
+5,Tunis Central Market,3,Retail
+6,Sfax Retail Market,3,Retail
+7,Cairo Wholesale Market,4,Wholesale
+8,Alexandria Retail Market,4,Retail
+9,Paris Retail Market,5,Retail
+10,Lyon Central Market,5,Retail

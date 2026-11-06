@@ -1,0 +1,21 @@
+commodity_id,commodity_name,category,unit
+1,Wheat flour,Cereals,kg
+2,Rice,Cereals,kg
+3,Bread,Bakery,kg
+4,Pasta,Cereals,kg
+5,Semolina,Cereals,kg
+6,Potatoes,Vegetables,kg
+7,Onions,Vegetables,kg
+8,Tomatoes,Vegetables,kg
+9,Carrots,Vegetables,kg
+10,Lentils,Pulses,kg
+11,Chickpeas,Pulses,kg
+12,Dry beans,Pulses,kg
+13,Milk,Dairy,liter
+14,Eggs,Dairy,dozen
+15,Chicken,Meat,kg
+16,Beef,Meat,kg
+17,Olive oil,Oils,liter
+18,Sunflower oil,Oils,liter
+19,Sugar,Other essentials,kg
+20,Apples,Fruits,kg
