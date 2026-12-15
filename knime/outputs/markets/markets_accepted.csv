@@ -1,0 +1,6 @@
+"market_id","market_name","country_id","market_type","market_name_clean","market_type_clean","country_name","dq_status"
+"1","Algiers Central Market","1","Retail","Algiers Central Market","Retail","Algeria","ACCEPTED"
+"2","Oran Wholesale Market","1","Wholesale","Oran Wholesale Market","Wholesale","Algeria","ACCEPTED"
+"6","Sfax Retail Market","3","Retail","Sfax Retail Market","Retail","tUnIsIa","ACCEPTED"
+"9","Paris Retail Market","5","Retail","Paris Retail Market","Retail","France","ACCEPTED"
+"10","Lyon Central Market","5","Retail","Lyon Central Market","Retail","France","ACCEPTED"

@@ -1,0 +1,5 @@
+"market_id","market_name","country_id","market_type","market_name_clean","market_type_clean","country_name","dq_status"
+"4","Rabat Retail Market","2","Retail","Rabat Retail Market","Retail",,"REJECTED"
+"5","Tunis Central Market","999","Retail","Tunis Central Market","Retail",,"REJECTED"
+"7","CAIRO WHOLESALE MARKET","4","Wholesale","CAIRO WHOLESALE MARKET","Wholesale",,"REJECTED"
+"8","Alexandria Retail Market","4","Retail","Alexandria Retail Market","Retail",,"REJECTED"
