@@ -6,7 +6,6 @@ __pycache__/
 dashboard/.env
 airflow/.env
 
-knime/outputs/
 airflow/logs/
 
 .streamlit/secrets.toml

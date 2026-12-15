@@ -1,0 +1,4 @@
+"country_id","country_name","currency_code","region","country_name_clean","currency_code_clean","region_clean","dq_status"
+"1","Algeria","DZD","North Africa","Algeria","DZD","North Africa","ACCEPTED"
+"3","tUnIsIa","TND","North Africa","Tunisia","TND","North Africa","ACCEPTED"
+"5","France","EUR","Europe","France","EUR","Europe","ACCEPTED"
