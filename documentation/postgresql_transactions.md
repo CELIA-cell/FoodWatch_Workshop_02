@@ -1,5 +1,61 @@
 # PostgreSQL et transactions (livrables 05 et 07)
 
+## 0. Reconstruire la base (mode d'emploi)
+
+La base elle-même n'est pas dans le repo : on la recrée avec les scripts.
+
+**Prérequis**
+- PostgreSQL 18 (version utilisée) avec `psql` accessible dans le terminal.
+- Cloner le repo et se placer à la racine du projet (les chemins des CSV sont relatifs).
+- Avant de lancer les scripts (accents) : `$env:PGCLIENTENCODING = "UTF8"`
+- Ne jamais écrire le mot de passe dans un fichier du repo.
+
+**Étapes (PowerShell, depuis la racine du projet)**
+```powershell
+psql -U postgres -c "CREATE DATABASE foodwatch;"
+psql -U postgres -d foodwatch -f database/staging/01_create_staging.sql
+psql -U postgres -d foodwatch -f database/staging/02_load_staging.sql
+psql -U postgres -d foodwatch -f database/staging/03_create_trusted.sql
+psql -U postgres -d foodwatch -f database/procedures/01_functions.sql
+psql -U postgres -d foodwatch -f database/procedures/02_procedures.sql
+psql -U postgres -d foodwatch -f database/procedures/03_transaction_tools.sql
+psql -U postgres -d foodwatch -c "CALL trusted.sp_load_all();"
+```
+Si la base `foodwatch` existe déjà (Workshop #01), sauter le `CREATE DATABASE`.
+Le schéma `public` (Workshop #01) n'est pas nécessaire au pipeline : il sert seulement de référence.
+
+**Vérification**
+```sql
+SELECT * FROM trusted.fn_batch_report((SELECT max(batch_id) FROM staging.load_batch WHERE status = 'SUCCESS'));
+```
+Attendu : countries 3/3, commodities 18/18, markets 5/5, price_observations 2393 acceptées / 2093 chargées / 300 erreurs.
+
+**Relancer après une correction des sorties KNIME**
+1. Remplacer les CSV dans `knime/outputs/`.
+2. Relancer `02_load_staging.sql` (il vide staging puis recharge).
+3. Vider trusted, puis recharger :
+```sql
+TRUNCATE trusted.price_observations, trusted.markets, trusted.commodities,
+         trusted.countries, trusted.load_error_log RESTART IDENTITY;
+CALL trusted.sp_load_all();
+```
+
+**Rejouer les démonstrations de transactions**
+```powershell
+$env:PGCLIENTENCODING = "UTF8"
+cmd /c "psql -U postgres -d foodwatch -a -f database\tests\transactions_demo.sql > evidence\transactions_log.txt 2>&1"
+```
+Les lignes `ERREUR:` du log sont des échecs voulus. Chaque exécution ajoute une ligne `FAILED` dans `staging.load_batch` (sans effet sur le chargement).
+
+**Problèmes fréquents**
+| Symptôme | Cause et solution |
+|---|---|
+| `\copy` ne marche pas | commande réservée à `psql`, pas à pgAdmin |
+| `chargÃ©es` ou accents abîmés | `PGCLIENTENCODING` non défini à UTF8 avant de lancer les scripts |
+| `relation ... does not exist` | scripts lancés dans le mauvais ordre |
+| 2 119 erreurs `23505` | `sp_load_all` appelé deux fois sans vider trusted |
+| fichier CSV introuvable | `psql` lancé hors de la racine du projet |
+
 ## 1. Architecture de la base
 Base `foodwatch`, trois schémas :
 - `public` : Workshop #01 (référence, non modifié).
